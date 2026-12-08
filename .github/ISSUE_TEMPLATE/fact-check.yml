@@ -1,0 +1,25 @@
+name: Fact check
+description: Something in the guide is wrong or out of date (e.g. a tax bracket or annual limit).
+labels: ["fact-check"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section
+      description: Section number and title, e.g. "§14. Marginal vs. Effective Tax Brackets".
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: What the guide says
+      description: Quote the sentence or figure.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What's correct, and your source
+      description: Link an official source (IRS, CFPB, SEC/Investor.gov, FDIC/NCUA, SSA) if you can.
+    validations:
+      required: true
